@@ -23,7 +23,7 @@ Análisis de la disponibilidad y rotación de inventario.
 Construcción de gráficos de dispersión para validar la hipótesis: ¿Influye el precio en la cantidad de reseñas recibidas?
 
 🛠️ Herramientas Utilizadas
-Python 3.x
+Python 3
 
 Pandas: Para la manipulación y limpieza de estructuras de datos.
 
